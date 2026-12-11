@@ -49,6 +49,20 @@ window.addEventListener('pageshow', (e) => {
   if (e.persisted) resetTimer();
 });
 
+const clockEl = document.querySelector('.clock');
+
+function renderClock() {
+  clockEl.textContent = new Date().toLocaleTimeString('ko-KR', {
+    hour: '2-digit',
+    minute: '2-digit',
+    second: '2-digit',
+    hour12: false,
+  });
+}
+
+renderClock();
+setInterval(renderClock, 1000);
+
 startBtn.addEventListener('click', startTimer);
 stopBtn.addEventListener('click', stopTimer);
 resetBtn.addEventListener('click', resetTimer);

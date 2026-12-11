@@ -31,6 +31,13 @@ h1 {
   color: #d94f3d;
 }
 
+.clock {
+  margin-top: -16px;
+  font-size: 1.1rem;
+  color: #7a6360;
+  font-variant-numeric: tabular-nums;
+}
+
 .timer {
   font-size: 5.5rem;
   font-weight: 700;
